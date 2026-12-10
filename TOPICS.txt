@@ -1,0 +1,16 @@
+war-thunder
+war-thunder-windows
+war-thunder-offline
+war-thunder-tool
+crew-planner
+crew-skills
+wt-tools
+war-thunder-build-planner
+war-thunder-scenario-planner
+war-thunder-stats-calculator
+war-thunder-crew-planner
+war-thunder-crew-planner-windows
+war-thunder-skill-costs
+war-thunder-priorities
+war-thunder-crew-presets
+war-thunder-export

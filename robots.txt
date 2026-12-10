@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shaperstring.github.io/war-thunder-crew-planner/sitemap.xml
